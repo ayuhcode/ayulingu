@@ -45,7 +45,7 @@
                     <td><i>Aux</i></td>
                     <td><i>chevaux</i></td>
                 <tr>
-                    <td>to.ART.PL</td>
+                    <td>to.<abbr title="Article">ART</abbr>.<abbr title="Plural">PL</abbr></td>
                     <td>horse.PL</td>
                 </tr>
                 <td colspan="2">"To the horses"</td>
@@ -72,26 +72,26 @@
                 <tr>
                     <td>-</td>
                     <td style="text-align: left">Seperator for segmentable morphemes. A word may has more than 1 morpheme, and we differentiate them by a 
-                        hyphen<br>e.g. <i>cats</i> → <i>cat-s</i> → <i>cat-PL</i>
+                        hyphen<br>e.g. <i>cats</i> → <i>cat-s</i> → <i>cat-<abbr title="Plural">PL</abbr></i>
                     </td>
                 <tr>
                     <td>.</td>
                     <td style="text-align: left">Seperator for glosses. When a morpheme has many components/functions that a gloss is not enough to describe,
-                        we use a dot<br>e.g. <i>walks</i> → <i>walk-s</i> → <i>walk-3SG.PRS</i> → "He/she/it walks".<br>
-                        The component <i>-s</i> gives information both about the person and the tense.
+                        we use a dot<br>e.g. <i>walks</i> → <i>walk-s</i> → <i>walk-<abbr title="Singular third person">3SG</abbr>.<abbr title="Present tense">PRS</abbr></i> → "He/she/it walks".<br>
+                        The element <i>-s</i> gives information both about the person and the tense.
                     </td>
                 <tr>
                     <td>~</td>
                     <td style="text-align: left">Marks <a href="reduptridup.html">reduplication and triduplication</a>. Reduplication and triduplication are when 
                         part of a word is repeated twice or thrice to change meaning or grammar.
-                        <br>e.g. Chinese <i>人人</i> → <i>person~REDUP</i> → <i>everyone</i><br>
+                        <br>e.g. Chinese <i>人人</i> → <i>person~<abbr title="Reduplication">REDUP</abbr></i> → <i>everyone</i><br>
                         The character for "person" when duplicated shifts its meaning to "everyone"
                     </td>
                 <tr>
                     <td>∅<br>0</td>
                     <td style="text-align: left">Marks null/zero morphemes. They are morphemes that are not in phonetic forms, you can
                         kinda relate them as "invisible". They still have a function, but they just don't appear in the surface.
-                        <br>e.g. <i>sheep</i> (plural) → <i>sheep-∅</i> → <i>sheep-PL</i>
+                        <br>e.g. <i>sheep</i> (plural) → <i>sheep-∅</i> → <i>sheep-<abbr title="Plural">PL</abbr></i>
                         <br>The plural form of <i>sheep</i> is still <i>sheep</i>, however, null morphemes are still there to give information
                         that the word is in plural.
                     </td>
@@ -270,27 +270,72 @@
             </table>
         </div>
         <div>
-            <h3 style="text-align: left;">III. Features</h3>
-            <ul style="text-align:justify;">
-                <li><i>Alignment word-by-word</i></li>
-                We usually left align the words in the object language with the corresponding words
-                in the translated language. For example, here's a gloss from Vietnamese to English:
-            <table border="0"; align="center";">
-                <tr>
-                    <td><i>Tôi</i></td>
-                    <td><i>muốn</i></td>
-                    <td><i>về</i></td>
-                    <td><i>nhà</i></td>
-                <tr>
-                    <td><i>I</i></td>
-                    <td><i>want</i></td>
-                    <td><i>go</i></td>
-                    <td><i>home</i></td>
-                </tr>
-                <td colspan="4">"I want to go home"</td>
-            </table>
-            </ul>
-            </p        </div>
+            <h3 style="text-align: left;">III. Examples</h3>
+            <p style="text-align:justify; text-justify:inter-word";>This is a simple glossing from Vietnamese to English:</p>
+                <table border="0"; align="center";">
+                    <tr>
+                        <td><i>Tôi</i></td>
+                        <td><i>muốn</i></td>
+                        <td><i>về</i></td>
+                        <td><i>nhà</i></td>
+                    <tr>
+                        <td><i>I</i></td>
+                        <td><i>want</i></td>
+                        <td><i>go</i></td>
+                        <td><i>home</i></td>
+                    </tr>
+                    <td colspan="4">"I want to go home"</td>
+                </table>
+            <p style="text-align:justify; text-justify:inter-word";>Commonly not every language can be translated word-to-word like that.
+                That's why punctuations are very important, as in this hyphen example from Lezgian (a language in Caucasus) to English:
+            </p>     
+                <table border="0"; align="center";">
+                    <tr>
+                        <td><i>Гила</i></td>
+                        <td><i>абурун</i></td>
+                        <td><i>ферма</i></td>
+                        <td><i>гьамишалугъ</i></td>
+                        <td><i>гуьгъуьна</i></td>
+                        <td><i>амукьдач</i></td>
+                    <tr>     
+                        <td><i>Gila</i></td>
+                        <td><i>aburun</i></td>
+                        <td><i>ferma</i></td>
+                        <td><i>hamišaluǧ</i></td>
+                        <td><i>güǧüna</i></td>
+                        <td><i>amuqʼdač</i></td>
+                    </tr>
+                    <tr>     
+                        <td><i>Gila</i></td>
+                        <td><i>abur-u-n</i></td>
+                        <td><i>ferma</i></td>
+                        <td><i>hamišaluǧ</i></td>
+                        <td><i>güǧüna</i></td>
+                        <td><i>amuqʼ-da-č</i></td>
+                    </tr>
+                    <tr>     
+                        <td><i>now</i></td>
+                        <td><i>they-<abbr title="Oblique case">OBL</abbr>-<abbr title="Genitive case">GEN</abbr></i></td>
+                        <td><i>farm</i></td>
+                        <td><i>forever</i></td>
+                        <td><i>behind</i></td>
+                        <td><i>stay-<abbr title="Future tense">FUT</abbr>-<abbr title="Negation">NEG</abbr></i></td>
+                    </tr>
+                    <td colspan="8">"Now their farm will not stay behind forever"</td>
+                </table>
+            <p style="text-align:justify; text-justify:inter-word";>An example of one-to-many correspondances glossing (one element has multiple glosses) from
+                Turkish to English:
+            </p>
+                <table border="0"; align="center";">
+                    <tr>
+                        <td><i>çıkmak</i></td>
+                    <tr>
+                        <td><i>çık-mak</i></td>
+                    <tr>
+                        <td><i>come.out-<abbr title="Infitive">INF</abbr></i></td>                    
+                    </tr>
+                    <td>'to come out'</td>
+                </table>
         <a href="../index.html">Return?</a>
     </body>
 </html>
