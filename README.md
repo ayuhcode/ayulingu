@@ -1,2 +1,2 @@
-# lingnote2
-A basic website that I dump everything I know about languages and linguistics
+# My personal linguistic website
+A basic HTML website that I dump everything I know about languages and linguistics. 
